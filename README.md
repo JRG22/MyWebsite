@@ -1,42 +1,27 @@
-# vue-project
+# CV Template
 
-This template should help get you started developing with Vue 3 in Vite.
+A minimal, responsive curriculum vitae built with Vue and Vite.
 
-## Recommended IDE Setup
+## Run locally
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+Use Node 22.12 or newer.
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+## Fill in your CV
+
+Select **Edit details** to replace the placeholders, add or remove entries, and save your changes. The editor stores changes in the current browser on this device.
+
+To change the default content for everyone, edit `initialCv` in `src/cv.ts`. Browser-saved changes take precedence over these defaults.
+
+Select **Print / PDF** to open the browser print dialog. Choose your browser's PDF destination to export a copy.
+
+## Checks
 
 ```sh
 npm run build
+npm test
 ```
